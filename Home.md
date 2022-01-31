@@ -12,7 +12,7 @@ It provides pipeline-aware commands to create, convert, query, edit, split, and 
 --------------------------------
 |     Verb|Noun                |
 |--------:|:-------------------|
-|  Convert|-Media              |
+|  [Convert](.\Convert-Media)|[-Media](.\Convert-Media)              |
 |ConvertTo|-Gif                |
 |         |-WaveForm           |
 |     Edit|-Media              |
