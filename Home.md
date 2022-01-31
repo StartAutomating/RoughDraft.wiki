@@ -11,9 +11,9 @@ It provides pipeline-aware commands to create, convert, query, edit, split, and 
 ### Commands
 --------------------------------
 |     Verb|Noun                |
-|--------:|:-------------------|
-|  [Convert](.\Convert-Media)|[-Media](.\Convert-Media)              |
-|ConvertTo|-Gif                |
+|-----------------------------------------------------------:|:----------------------------------------------------------------------|
+|  [Convert](/StartAutomating/RoughDraft/wiki/Convert-Media) | [-Media](/StartAutomating/RoughDraft/wiki/Convert-Media)              |
+|  [ConvertTo](/StartAutomating/RoughDraft/wiki/ConvertTo-Gif)|[-Gif](/StartAutomating/RoughDraft/wiki/ConvertTo-Gif)
 |         |-WaveForm           |
 |     Edit|-Media              |
 |      Get|-FFMpeg             |
