@@ -1,0 +1,53 @@
+
+C:\Users\JamesBrundage\Documents\WindowsPowerShell\Modules\RoughDraft\Extension\Vibrato.RoughDraft.Extension.ps1
+----------------------------------------------------------------------------------------------------------------
+### Synopsis
+Vibrato effect
+
+---
+### Description
+
+Sinusoidal phase modulation.
+
+---
+### Related Links
+* [](https://ffmpeg.org/ffmpeg-filters.html#vibrato)
+---
+### Parameters
+#### **Vibrato**
+
+If set, will use the vibrato effect
+
+
+
+|Type          |Requried|Postion|PipelineInput|
+|--------------|--------|-------|-------------|
+|```[Switch]```|true    |named  |false        |
+---
+#### **VibratoFrequency**
+
+Modulation frequency in Hertz. Range is 0.1 - 20000.0. Default value is 5.0 Hz.
+
+
+
+|Type          |Requried|Postion|PipelineInput|
+|--------------|--------|-------|-------------|
+|```[Single]```|false   |1      |false        |
+---
+#### **VibratoDepth**
+
+Depth of modulation as a percentage. Range is 0.0 - 1.0. Default value is 0.5.
+
+
+
+|Type          |Requried|Postion|PipelineInput|
+|--------------|--------|-------|-------------|
+|```[Single]```|false   |2      |false        |
+---
+### Syntax
+```PowerShell
+C:\Users\JamesBrundage\Documents\WindowsPowerShell\Modules\RoughDraft\Extension\Vibrato.RoughDraft.Extension.ps1 -Vibrato [[-VibratoFrequency] <Single>] [[-VibratoDepth] <Single>] [<CommonParameters>]
+```
+---
+
+
