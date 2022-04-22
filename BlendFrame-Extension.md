@@ -16,11 +16,19 @@ Blends Successive Frames
 ### Parameters
 #### **BlendFrame**
 
+If set, will blend frames
+
+
+
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
 |```[Switch]```|true    |named  |false        |
 ---
 #### **BlendMode**
+
+The blend mode.
+
+
 
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
@@ -28,11 +36,19 @@ Blends Successive Frames
 ---
 #### **BlendColorMode**
 
+The blend mode for a given color
+
+
+
 |Type            |Requried|Postion|PipelineInput|
 |----------------|--------|-------|-------------|
 |```[String[]]```|false   |2      |false        |
 ---
 #### **BlendExpression**
+
+The blend expression
+
+
 
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
@@ -40,17 +56,29 @@ Blends Successive Frames
 ---
 #### **BlendColorExpression**
 
+One or more blend color expressions
+
+
+
 |Type            |Requried|Postion|PipelineInput|
 |----------------|--------|-------|-------------|
 |```[String[]]```|false   |4      |false        |
 ---
 #### **BlendOpacity**
 
+The blend opacity
+
+
+
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
 |```[String]```|false   |5      |false        |
 ---
 #### **BlendColorOpacity**
+
+One or more blend color opacities.
+
+
 
 |Type            |Requried|Postion|PipelineInput|
 |----------------|--------|-------|-------------|

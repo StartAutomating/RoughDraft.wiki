@@ -16,11 +16,19 @@ Adjusts color contrast
 ### Parameters
 #### **ColorContrast**
 
+If set, will adjust color contrast
+
+
+
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
 |```[Switch]```|true    |named  |false        |
 ---
 #### **RedCyanColorContrast**
+
+The constrast between Red and Cyan.  Valid between -1 and 1.
+
+
 
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
@@ -28,11 +36,19 @@ Adjusts color contrast
 ---
 #### **GreenMagentaColorContrast**
 
+The constrast between Green and Magenta.  Valid between -1 and 1.
+
+
+
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
 |```[Single]```|false   |2      |false        |
 ---
 #### **BlueYellowColorContrast**
+
+The constrast between Blue and Yellow.  Valid between -1 and 1.
+
+
 
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
@@ -40,11 +56,19 @@ Adjusts color contrast
 ---
 #### **RedCyanConstrastWeight**
 
+The weight of the constrast between Red and Cyan.  Valid between 0 and 1.
+
+
+
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
 |```[Single]```|false   |4      |false        |
 ---
 #### **GreenMagentaConstrastWeight**
+
+The weight of the constrast between Green and Magenta.  Valid between 0 and 1.
+
+
 
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
@@ -52,11 +76,19 @@ Adjusts color contrast
 ---
 #### **BlueYellowConstrastWeight**
 
+The weight of the constrast between Blue and Yellow.  Valid between 0 and 1.
+
+
+
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
 |```[Single]```|false   |6      |false        |
 ---
 #### **ColorContrastPreserveLightness**
+
+The amount of lightness that should be preserved.  Valid between 0 and 1.
+
+
 
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|

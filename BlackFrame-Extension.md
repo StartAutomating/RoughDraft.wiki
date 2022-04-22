@@ -11,16 +11,7 @@ Detects black frames in an video stream, using the blackframe filter.
 
 ---
 ### Related Links
-* [https://ffmpeg.org/ffmpeg-filters.html#blackframe
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#blackframe
-
-It's an extension)
-* [https://ffmpeg.org/ffmpeg-filters.html#blackframe
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#blackframe
-
-It's an extension)
+* [https://ffmpeg.org/ffmpeg-filters.html#blackframe](https://ffmpeg.org/ffmpeg-filters.html#blackframe)
 ---
 ### Parameters
 #### **BlackFrameDetect**

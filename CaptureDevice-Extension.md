@@ -9,8 +9,6 @@ Gets capture devices
 
 Gets capture device information
 
-It's an extension
-
 ---
 ### Parameters
 #### **ListCaptureDevice**
