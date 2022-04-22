@@ -11,9 +11,9 @@ Splits media files
 
 ---
 ### Related Links
-* [Get-Media](Get-Media)
-* [Join-Media](Join-Media)
-* [Get-RoughDraftExtension](Get-RoughDraftExtension)
+* [](Get-Media)
+* [](Join-Media)
+* [](Get-RoughDraftExtension)
 ---
 ### Examples
 #### EXAMPLE 1

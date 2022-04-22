@@ -11,10 +11,8 @@ Draw subtitles on top of input video using the libass library
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#subtitles-1)
-* [https://ffmpeg.org/ffmpeg-filters.html#ass
-
-It's an extension for Edit-Media](https://ffmpeg.org/ffmpeg-filters.html#ass
+* [https://ffmpeg.org/ffmpeg-filters.html#subtitles-1](https://ffmpeg.org/ffmpeg-filters.html#subtitles-1)
+* [https://ffmpeg.org/ffmpeg-filters.html#subtitles-1](https://ffmpeg.org/ffmpeg-filters.html#ass
 
 It's an extension for Edit-Media)
 ---

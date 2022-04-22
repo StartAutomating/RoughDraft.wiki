@@ -13,7 +13,9 @@ Warning: This filter requires memory to buffer the entire clip.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#reverse
+* [https://ffmpeg.org/ffmpeg-filters.html#reverse
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#reverse
 
 It's an extension)
 * [https://ffmpeg.org/ffmpeg-filters.html#reverse

@@ -11,9 +11,9 @@ Modifies media files to apply advanced filters
 
 ---
 ### Related Links
-* [Convert-Media](Convert-Media)
-* [Get-Media](Get-Media)
-* [Get-RoughDraftExtension](Get-RoughDraftExtension)
+* [](Convert-Media)
+* [](Get-Media)
+* [](Get-RoughDraftExtension)
 ---
 ### Examples
 #### EXAMPLE 1

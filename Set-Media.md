@@ -11,7 +11,7 @@ Sets media metadata, using ffmpeg
 
 ---
 ### Related Links
-* [Get-Media](Get-Media)
+* [](Get-Media)
 ---
 ### Examples
 #### EXAMPLE 1

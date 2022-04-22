@@ -11,12 +11,12 @@ Blurs Video, using a variety of FFMpeg filters.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#avgblur)
-* [](https://ffmpeg.org/ffmpeg-filters.html#boxblur)
-* [](https://ffmpeg.org/ffmpeg-filters.html#dblur)
-* [](https://ffmpeg.org/ffmpeg-filters.html#gblur)
-* [](https://ffmpeg.org/ffmpeg-filters.html#smartblur-1)
-* [](https://ffmpeg.org/ffmpeg-filters.html#yaepblur)
+* [https://ffmpeg.org/ffmpeg-filters.html#avgblur](https://ffmpeg.org/ffmpeg-filters.html#avgblur)
+* [https://ffmpeg.org/ffmpeg-filters.html#boxblur](https://ffmpeg.org/ffmpeg-filters.html#boxblur)
+* [https://ffmpeg.org/ffmpeg-filters.html#dblur](https://ffmpeg.org/ffmpeg-filters.html#dblur)
+* [https://ffmpeg.org/ffmpeg-filters.html#gblur](https://ffmpeg.org/ffmpeg-filters.html#gblur)
+* [https://ffmpeg.org/ffmpeg-filters.html#smartblur-1](https://ffmpeg.org/ffmpeg-filters.html#smartblur-1)
+* [https://ffmpeg.org/ffmpeg-filters.html#yaepblur](https://ffmpeg.org/ffmpeg-filters.html#yaepblur)
 ---
 ### Parameters
 #### **Blur**

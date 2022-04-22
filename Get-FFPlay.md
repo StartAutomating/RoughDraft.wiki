@@ -11,7 +11,7 @@ Gets FFMpeg, if installed
 
 ---
 ### Related Links
-* [Use-FFMpeg](Use-FFMpeg)
+* [](Use-FFMpeg)
 ---
 ### Examples
 #### EXAMPLE 1

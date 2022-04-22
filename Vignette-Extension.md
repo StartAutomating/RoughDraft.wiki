@@ -11,7 +11,9 @@ Applies a vignette filter to a video source.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#vignette
+* [https://ffmpeg.org/ffmpeg-filters.html#vignette
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#vignette
 
 It's an extension)
 * [https://ffmpeg.org/ffmpeg-filters.html#vignette

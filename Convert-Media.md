@@ -11,8 +11,8 @@ Converts media from one format to another, using ffmpeg
 
 ---
 ### Related Links
-* [Get-Media](Get-Media)
-* [Get-RoughDraftExtension](Get-RoughDraftExtension)
+* [](Get-Media)
+* [](Get-RoughDraftExtension)
 ---
 ### Examples
 #### EXAMPLE 1

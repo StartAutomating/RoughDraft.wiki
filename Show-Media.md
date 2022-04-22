@@ -11,7 +11,7 @@ Shows media, using FFPlay
 
 ---
 ### Related Links
-* [Get-RoughDraftExtension](Get-RoughDraftExtension)
+* [](Get-RoughDraftExtension)
 ---
 ### Examples
 #### EXAMPLE 1

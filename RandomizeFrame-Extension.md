@@ -11,7 +11,7 @@ Flush video frames from internal cache of frames into a random order. No frame i
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#random)
+* [https://ffmpeg.org/ffmpeg-filters.html#random](https://ffmpeg.org/ffmpeg-filters.html#random)
 ---
 ### Parameters
 #### **RandomizeFrame**

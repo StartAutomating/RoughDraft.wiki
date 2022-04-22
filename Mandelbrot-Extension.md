@@ -11,7 +11,9 @@ Generates fractals using the mandelbrot filter.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#mandelbrot
+* [https://ffmpeg.org/ffmpeg-filters.html#mandelbrot
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#mandelbrot
 
 It's an extension)
 * [https://ffmpeg.org/ffmpeg-filters.html#mandelbrot

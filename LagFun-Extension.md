@@ -11,7 +11,7 @@ This filter makes short flashes of light appear longer.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#lagfun)
+* [https://ffmpeg.org/ffmpeg-filters.html#lagfun](https://ffmpeg.org/ffmpeg-filters.html#lagfun)
 ---
 ### Parameters
 #### **LagFun**

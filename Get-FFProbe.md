@@ -11,7 +11,7 @@ Gets FFProbe, if installed
 
 ---
 ### Related Links
-* [Use-FFProbe](Use-FFProbe)
+* [](Use-FFProbe)
 ---
 ### Examples
 #### EXAMPLE 1

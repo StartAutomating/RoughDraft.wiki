@@ -11,7 +11,7 @@ Runs ffprobe.
 
 ---
 ### Related Links
-* [Use-FFMpeg](Use-FFMpeg)
+* [](Use-FFMpeg)
 ---
 ### Examples
 #### EXAMPLE 1

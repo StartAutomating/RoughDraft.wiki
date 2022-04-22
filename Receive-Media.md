@@ -11,7 +11,7 @@ Receives media from inputs.
 
 ---
 ### Related Links
-* [Send-Media](Send-Media)
+* [](Send-Media)
 ---
 ### Examples
 #### EXAMPLE 1

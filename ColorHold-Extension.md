@@ -11,7 +11,7 @@ Remove all color information for all RGB colors except for certain one.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#colorhold)
+* [https://ffmpeg.org/ffmpeg-filters.html#colorhold](https://ffmpeg.org/ffmpeg-filters.html#colorhold)
 ---
 ### Parameters
 #### **ColorHold**

@@ -11,8 +11,8 @@ Runs ffmpeg directly.
 
 ---
 ### Related Links
-* [Use-FFProbe](Use-FFProbe)
-* [Use-FFPlay](Use-FFPlay)
+* [](Use-FFProbe)
+* [](Use-FFPlay)
 ---
 ### Examples
 #### EXAMPLE 1

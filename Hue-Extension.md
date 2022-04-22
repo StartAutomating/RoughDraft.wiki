@@ -11,7 +11,7 @@ Adjusts the Hue of a video source
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#hue)
+* [https://ffmpeg.org/ffmpeg-filters.html#hue](https://ffmpeg.org/ffmpeg-filters.html#hue)
 ---
 ### Parameters
 #### **SetHue**

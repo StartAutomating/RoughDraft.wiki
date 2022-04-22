@@ -11,7 +11,7 @@ Extends Get-Media to enable the downloading of videos from YouTube and other sou
 
 ---
 ### Related Links
-* [](http://ytdl-org.github.io/youtube-dl/)
+* [http://ytdl-org.github.io/youtube-dl/](http://ytdl-org.github.io/youtube-dl/)
 ---
 ### Parameters
 #### **YouTubeURL**

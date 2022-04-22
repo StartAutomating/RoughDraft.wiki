@@ -11,7 +11,9 @@ Generates an audio sine wave
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#sine
+* [https://ffmpeg.org/ffmpeg-filters.html#sine
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#sine
 
 It's an extension)
 * [https://ffmpeg.org/ffmpeg-filters.html#sine

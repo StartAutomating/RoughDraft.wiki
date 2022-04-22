@@ -11,9 +11,9 @@ Joins multiple media files together into a single file.
 
 ---
 ### Related Links
-* [Get-Media](Get-Media)
-* [Convert-Media](Convert-Media)
-* [Get-RoughDraftExtension](Get-RoughDraftExtension)
+* [](Get-Media)
+* [](Convert-Media)
+* [](Get-RoughDraftExtension)
 ---
 ### Parameters
 #### **InputPath**

@@ -11,8 +11,8 @@ Gets metadata about a media file, using FFProbe.
 
 ---
 ### Related Links
-* [Set-Media](Set-Media)
-* [Get-RoughDraftExtension](Get-RoughDraftExtension)
+* [](Set-Media)
+* [](Get-RoughDraftExtension)
 ---
 ### Examples
 #### EXAMPLE 1

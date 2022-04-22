@@ -11,9 +11,9 @@ Converts an input video into a high-quality animated GIF
 
 ---
 ### Related Links
-* [Get-Media](Get-Media)
-* [Join-Media](Join-Media)
-* [Convert-Media](Convert-Media)
+* [](Get-Media)
+* [](Join-Media)
+* [](Convert-Media)
 ---
 ### Examples
 #### EXAMPLE 1

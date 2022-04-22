@@ -11,8 +11,8 @@ Runs FFPlay.
 
 ---
 ### Related Links
-* [Use-FFMpeg](Use-FFMpeg)
-* [Use-FFPlay](Use-FFPlay)
+* [](Use-FFMpeg)
+* [](Use-FFPlay)
 ---
 ### Examples
 #### EXAMPLE 1

@@ -11,7 +11,7 @@ Crops Video, using the ffmpeg crop filter
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#crop)
+* [https://ffmpeg.org/ffmpeg-filters.html#crop](https://ffmpeg.org/ffmpeg-filters.html#crop)
 ---
 ### Parameters
 #### **CropVideo**

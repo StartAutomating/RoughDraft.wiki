@@ -11,7 +11,9 @@ Applies the datascope filter
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#datascope
+* [https://ffmpeg.org/ffmpeg-filters.html#datascope
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#datascope
 
 It's an extension)
 * [https://ffmpeg.org/ffmpeg-filters.html#datascope

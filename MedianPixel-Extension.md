@@ -11,10 +11,8 @@ Pick median pixel from certain rectangle defined by radius.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#median)
-* [https://ffmpeg.org/ffmpeg-filters.html#tmedian
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#tmedian
+* [https://ffmpeg.org/ffmpeg-filters.html#median](https://ffmpeg.org/ffmpeg-filters.html#median)
+* [https://ffmpeg.org/ffmpeg-filters.html#median](https://ffmpeg.org/ffmpeg-filters.html#tmedian
 
 It's an extension)
 ---

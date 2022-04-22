@@ -11,7 +11,7 @@ Uses the edgedetect filter to outline edges found in a video.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#edgedetect)
+* [https://ffmpeg.org/ffmpeg-filters.html#edgedetect](https://ffmpeg.org/ffmpeg-filters.html#edgedetect)
 ---
 ### Parameters
 #### **EdgeDetect**

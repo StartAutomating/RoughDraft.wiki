@@ -11,7 +11,7 @@ Blends Multiple Videos
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#blend)
+* [https://ffmpeg.org/ffmpeg-filters.html#blend](https://ffmpeg.org/ffmpeg-filters.html#blend)
 ---
 ### Parameters
 #### **BlendVideo**

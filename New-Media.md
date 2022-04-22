@@ -11,7 +11,7 @@ Creates audio and video files using ffmpeg
 
 ---
 ### Related Links
-* [Get-RoughDraftExtension](Get-RoughDraftExtension)
+* [](Get-RoughDraftExtension)
 ---
 ### Examples
 #### EXAMPLE 1

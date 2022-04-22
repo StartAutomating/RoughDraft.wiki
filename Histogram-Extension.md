@@ -11,7 +11,7 @@ Compute and draw a color distribution histogram for the input video.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#histogram)
+* [https://ffmpeg.org/ffmpeg-filters.html#histogram](https://ffmpeg.org/ffmpeg-filters.html#histogram)
 ---
 ### Parameters
 #### **Histogram**

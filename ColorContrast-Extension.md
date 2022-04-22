@@ -11,7 +11,7 @@ Adjusts color contrast
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#colorcontrast)
+* [https://ffmpeg.org/ffmpeg-filters.html#colorcontrast](https://ffmpeg.org/ffmpeg-filters.html#colorcontrast)
 ---
 ### Parameters
 #### **ColorContrast**

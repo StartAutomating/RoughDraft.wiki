@@ -11,7 +11,9 @@ Detects silence in an audio stream, using the cropdetect filter.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#cropdetect
+* [https://ffmpeg.org/ffmpeg-filters.html#cropdetect
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#cropdetect
 
 It's an extension)
 * [https://ffmpeg.org/ffmpeg-filters.html#cropdetect

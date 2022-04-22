@@ -11,7 +11,9 @@ Generates a Sierpinski fractal, using the sierpinski filter
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#sierpinski
+* [https://ffmpeg.org/ffmpeg-filters.html#sierpinski
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#sierpinski
 
 It's an extension)
 * [https://ffmpeg.org/ffmpeg-filters.html#sierpinski

@@ -11,8 +11,8 @@ Gets FFMpeg, if installed
 
 ---
 ### Related Links
-* [Use-FFMpeg](Use-FFMpeg)
-* [Get-RoughDraftExtension](Get-RoughDraftExtension)
+* [](Use-FFMpeg)
+* [](Get-RoughDraftExtension)
 ---
 ### Examples
 #### EXAMPLE 1

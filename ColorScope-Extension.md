@@ -11,7 +11,7 @@ Display CIE color diagram with pixels overlaid onto it.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#ciescope)
+* [https://ffmpeg.org/ffmpeg-filters.html#ciescope](https://ffmpeg.org/ffmpeg-filters.html#ciescope)
 ---
 ### Parameters
 #### **ColorScope**

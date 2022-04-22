@@ -11,7 +11,9 @@ Detects silence in an audio stream, using the silencedetect filter.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#silencedetect
+* [https://ffmpeg.org/ffmpeg-filters.html#silencedetect
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#silencedetect
 
 It's an extension)
 * [https://ffmpeg.org/ffmpeg-filters.html#silencedetect

@@ -19,7 +19,9 @@ Multiple echoes can have different delays and decays.
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#aecho
+* [https://ffmpeg.org/ffmpeg-filters.html#aecho
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#aecho
 
 It's an extension)
 * [https://ffmpeg.org/ffmpeg-filters.html#aecho

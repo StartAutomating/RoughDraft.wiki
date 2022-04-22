@@ -11,7 +11,7 @@ Skews video, using the shear filter
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#shear)
+* [https://ffmpeg.org/ffmpeg-filters.html#shear](https://ffmpeg.org/ffmpeg-filters.html#shear)
 ---
 ### Parameters
 #### **Skew**

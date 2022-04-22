@@ -11,7 +11,7 @@ Fades in video, using the fade filter
 
 ---
 ### Related Links
-* [](https://ffmpeg.org/ffmpeg-filters.html#fade)
+* [https://ffmpeg.org/ffmpeg-filters.html#fade](https://ffmpeg.org/ffmpeg-filters.html#fade)
 ---
 ### Parameters
 #### **FadeIn**
