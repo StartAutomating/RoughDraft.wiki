@@ -9,8 +9,6 @@ Applies a Sepia Filter
 
 Uses the ffmpeg colorchannelmixer to apply a Sepia filter.
 
-It's an extension
-
 ---
 ### Parameters
 #### **Sepia**

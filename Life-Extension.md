@@ -11,16 +11,7 @@ Uses the ffmpeg filter for life
 
 ---
 ### Related Links
-* [https://ffmpeg.org/ffmpeg-filters.html#life
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#life
-
-It's an extension)
-* [https://ffmpeg.org/ffmpeg-filters.html#life
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#life
-
-It's an extension)
+* [https://ffmpeg.org/ffmpeg-filters.html#life](https://ffmpeg.org/ffmpeg-filters.html#life)
 ---
 ### Parameters
 #### **Life**

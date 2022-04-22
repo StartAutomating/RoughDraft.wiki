@@ -11,25 +11,24 @@ Generates an audio sine wave
 
 ---
 ### Related Links
-* [https://ffmpeg.org/ffmpeg-filters.html#sine
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#sine
-
-It's an extension)
-* [https://ffmpeg.org/ffmpeg-filters.html#sine
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#sine
-
-It's an extension)
+* [https://ffmpeg.org/ffmpeg-filters.html#sine](https://ffmpeg.org/ffmpeg-filters.html#sine)
 ---
 ### Parameters
 #### **Sine**
+
+If set, will generate a sine tone
+
+
 
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
 |```[Switch]```|true    |named  |false        |
 ---
 #### **SineFrequency**
+
+The frequency of the sine tone.
+
+
 
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|

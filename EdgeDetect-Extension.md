@@ -16,6 +16,10 @@ Uses the edgedetect filter to outline edges found in a video.
 ### Parameters
 #### **EdgeDetect**
 
+If set, will detect edges
+
+
+
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
 |```[Switch]```|true    |named  |false        |

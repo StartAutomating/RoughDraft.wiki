@@ -9,8 +9,6 @@ Lists protocols
 
 Lists the protocols available to ffmpeg.
 
-It's an extension
-
 ---
 ### Parameters
 #### **Protocol**

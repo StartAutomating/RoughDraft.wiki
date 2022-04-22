@@ -11,16 +11,7 @@ Scrolls video, using the scroll filter
 
 ---
 ### Related Links
-* [https://ffmpeg.org/ffmpeg-filters.html#scroll
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#scroll
-
-It's an extension)
-* [https://ffmpeg.org/ffmpeg-filters.html#scroll
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#scroll
-
-It's an extension)
+* [https://ffmpeg.org/ffmpeg-filters.html#scroll](https://ffmpeg.org/ffmpeg-filters.html#scroll)
 ---
 ### Parameters
 #### **Scroll**
