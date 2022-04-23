@@ -11,16 +11,7 @@ Make video monochrome, using the monochrome filter.
 
 ---
 ### Related Links
-* [https://ffmpeg.org/ffmpeg-filters.html#monochrome
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#monochrome
-
-It's an extension)
-* [https://ffmpeg.org/ffmpeg-filters.html#monochrome
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#monochrome
-
-It's an extension)
+* [https://ffmpeg.org/ffmpeg-filters.html#monochrome](https://ffmpeg.org/ffmpeg-filters.html#monochrome)
 ---
 ### Parameters
 #### **Monochrome**

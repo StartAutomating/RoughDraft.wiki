@@ -9,8 +9,6 @@ Creates a playlist
 
 Creates a playlist out of several audio files.
 
-It's an extension
-
 ---
 ### Parameters
 #### **Playlist**

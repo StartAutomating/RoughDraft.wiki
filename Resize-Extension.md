@@ -10,12 +10,15 @@ Resizes a video
 Applies the resize filter to a video.
 
 ---
+### Related Links
+* [https://ffmpeg.org/ffmpeg-filters.html#scale-1](https://ffmpeg.org/ffmpeg-filters.html#scale-1)
+---
 ### Examples
 #### EXAMPLE 1
 ```PowerShell
 Convert-Media
 ```
-It's an extension
+
 ---
 ### Parameters
 #### **Resize**

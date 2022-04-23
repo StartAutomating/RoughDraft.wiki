@@ -13,16 +13,7 @@ Warning: This filter requires memory to buffer the entire clip.
 
 ---
 ### Related Links
-* [https://ffmpeg.org/ffmpeg-filters.html#areverse
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#areverse
-
-It's an extension)
-* [https://ffmpeg.org/ffmpeg-filters.html#areverse
-
-It's an extension](https://ffmpeg.org/ffmpeg-filters.html#areverse
-
-It's an extension)
+* [https://ffmpeg.org/ffmpeg-filters.html#areverse](https://ffmpeg.org/ffmpeg-filters.html#areverse)
 ---
 ### Parameters
 #### **ReverseAudio**

@@ -10,6 +10,10 @@ Adjusts the rate of media.
 Adjusts the playback rate of media, making it slower or faster.
 
 ---
+### Related Links
+* [https://ffmpeg.org/ffmpeg-filters.html#setpts](https://ffmpeg.org/ffmpeg-filters.html#setpts)
+* [https://ffmpeg.org/ffmpeg-filters.html#atempo](https://ffmpeg.org/ffmpeg-filters.html#atempo)
+---
 ### Parameters
 #### **Rate**
 
@@ -28,8 +32,6 @@ This uses a variety of filters:
 * setpts
 * atempo
 * asetpts
-
-It's an extension
 
 
 
