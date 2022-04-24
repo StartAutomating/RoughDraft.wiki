@@ -9,20 +9,11 @@ Lists filters
 
 Lists filters available in FFMpeg.
 
----
-### Examples
-#### EXAMPLE 1
-```PowerShell
-Get-FFMpeg -ListFilter
-```
+It's an extension
 
 ---
 ### Parameters
 #### **ListFilter**
-
-If set, will list filters
-
-
 
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|

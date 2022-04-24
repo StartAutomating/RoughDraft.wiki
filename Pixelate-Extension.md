@@ -11,7 +11,16 @@ Applies a pixelation effect, by using a chain of two scale filters
 
 ---
 ### Related Links
-* [https://ffmpeg.org/ffmpeg-filters.html#scale](https://ffmpeg.org/ffmpeg-filters.html#scale)
+* [https://ffmpeg.org/ffmpeg-filters.html#scale
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#scale
+
+It's an extension)
+* [https://ffmpeg.org/ffmpeg-filters.html#scale
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#scale
+
+It's an extension)
 ---
 ### Parameters
 #### **Pixelate**

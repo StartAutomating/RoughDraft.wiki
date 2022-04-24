@@ -13,13 +13,6 @@ Adjusts the Hue of a video source
 ### Related Links
 * [https://ffmpeg.org/ffmpeg-filters.html#hue](https://ffmpeg.org/ffmpeg-filters.html#hue)
 ---
-### Examples
-#### EXAMPLE 1
-```PowerShell
-Edit-Media -InputPath "TestSource.mp4" -SetHue -HueDegree 60 # Adjust hue by 60 degrees
-```
-
----
 ### Parameters
 #### **SetHue**
 

@@ -13,10 +13,6 @@ Sends, Receives, and Displays the Linux Frame Buffer
 ### Parameters
 #### **FrameBuffer**
 
-The frame buffer index
-
-
-
 |Type         |Requried|Postion|PipelineInput|
 |-------------|--------|-------|-------------|
 |```[Int32]```|true    |1      |false        |

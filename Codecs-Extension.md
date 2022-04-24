@@ -9,6 +9,8 @@ Lists codecs
 
 Lists the codecs available to ffmpeg.
 
+It's an extension
+
 ---
 ### Parameters
 #### **ListCodec**

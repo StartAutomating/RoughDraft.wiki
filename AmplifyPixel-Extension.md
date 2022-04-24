@@ -11,7 +11,20 @@ Amplify differences between current pixel and pixels of adjacent frames in same 
 
 ---
 ### Related Links
-* [https://ffmpeg.org/ffmpeg-filters.html#amplify](https://ffmpeg.org/ffmpeg-filters.html#amplify)
+* [https://ffmpeg.org/ffmpeg-filters.html#amplify
+
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#amplify
+
+
+It's an extension)
+* [https://ffmpeg.org/ffmpeg-filters.html#amplify
+
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#amplify
+
+
+It's an extension)
 ---
 ### Parameters
 #### **AmplifyPixel**

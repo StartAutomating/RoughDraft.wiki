@@ -12,12 +12,14 @@ Pick median pixel from certain rectangle defined by radius.
 ---
 ### Related Links
 * [https://ffmpeg.org/ffmpeg-filters.html#median](https://ffmpeg.org/ffmpeg-filters.html#median)
-* [https://ffmpeg.org/ffmpeg-filters.html#tmedian](https://ffmpeg.org/ffmpeg-filters.html#tmedian)
+* [https://ffmpeg.org/ffmpeg-filters.html#median](https://ffmpeg.org/ffmpeg-filters.html#tmedian
+
+It's an extension)
 ---
 ### Parameters
 #### **MedianPixel**
 
-If set, will pick median pixels.
+The audio gain, either in decibals (i.e. 12db) or as a ratio (i.e. 1.5)
 
 
 

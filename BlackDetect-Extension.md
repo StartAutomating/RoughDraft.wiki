@@ -11,7 +11,16 @@ Detects black periods within a video, using the blackdetect filter.
 
 ---
 ### Related Links
-* [https://ffmpeg.org/ffmpeg-filters.html#blackdetect](https://ffmpeg.org/ffmpeg-filters.html#blackdetect)
+* [https://ffmpeg.org/ffmpeg-filters.html#blackdetect
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#blackdetect
+
+It's an extension)
+* [https://ffmpeg.org/ffmpeg-filters.html#blackdetect
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#blackdetect
+
+It's an extension)
 ---
 ### Parameters
 #### **BlackDetect**

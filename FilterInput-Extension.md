@@ -9,6 +9,8 @@ Gets filter details
 
 Gets details about a particular filter.
 
+It's an extension
+
 ---
 ### Parameters
 #### **FilterName**

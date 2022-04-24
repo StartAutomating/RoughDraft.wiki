@@ -13,14 +13,16 @@ Warning: This filter requires memory to buffer the entire clip.
 
 ---
 ### Related Links
-* [https://ffmpeg.org/ffmpeg-filters.html#reverse](https://ffmpeg.org/ffmpeg-filters.html#reverse)
----
-### Examples
-#### EXAMPLE 1
-```PowerShell
-Edit-Media -InputPath "TestSource.gif" -ReverseVideo
-```
+* [https://ffmpeg.org/ffmpeg-filters.html#reverse
 
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#reverse
+
+It's an extension)
+* [https://ffmpeg.org/ffmpeg-filters.html#reverse
+
+It's an extension](https://ffmpeg.org/ffmpeg-filters.html#reverse
+
+It's an extension)
 ---
 ### Parameters
 #### **ReverseVideo**

@@ -9,6 +9,8 @@ Sets album artwork
 
 Sets album artwork by adding a secondary stream to an audio file and setting the appropriate metadata.
 
+It's an extension
+
 ---
 ### Parameters
 #### **AlbumArt**

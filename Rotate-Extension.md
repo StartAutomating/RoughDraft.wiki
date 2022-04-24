@@ -12,7 +12,9 @@ Applies the rotate filter to rotate a video.
 ---
 ### Related Links
 * [https://ffmpeg.org/ffmpeg-filters.html#rotate](https://ffmpeg.org/ffmpeg-filters.html#rotate)
-* [https://ffmpeg.org/ffmpeg-filters.html#transpose-1](https://ffmpeg.org/ffmpeg-filters.html#transpose-1)
+* [https://ffmpeg.org/ffmpeg-filters.html#rotate](https://ffmpeg.org/ffmpeg-filters.html#transpose-1    
+
+It's an extension)
 ---
 ### Parameters
 #### **Rotate**

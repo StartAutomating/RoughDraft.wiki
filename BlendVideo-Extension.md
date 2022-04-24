@@ -16,19 +16,11 @@ Blends Multiple Videos
 ### Parameters
 #### **BlendVideo**
 
-If set, will blend multiple videos
-
-
-
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
 |```[Switch]```|true    |named  |false        |
 ---
 #### **BlendMode**
-
-The blend mode.
-
-
 
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
@@ -36,19 +28,11 @@ The blend mode.
 ---
 #### **BlendColorMode**
 
-One or more blend modes for a given color.
-
-
-
 |Type            |Requried|Postion|PipelineInput|
 |----------------|--------|-------|-------------|
 |```[String[]]```|false   |2      |false        |
 ---
 #### **BlendExpression**
-
-The blend expression
-
-
 
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
@@ -56,29 +40,17 @@ The blend expression
 ---
 #### **BlendColorExpression**
 
-The blend expressions for a given color
-
-
-
 |Type            |Requried|Postion|PipelineInput|
 |----------------|--------|-------|-------------|
 |```[String[]]```|false   |4      |false        |
 ---
 #### **BlendOpacity**
 
-The blend opacity.
-
-
-
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
 |```[String]```|false   |5      |false        |
 ---
 #### **BlendColorOpacity**
-
-The blend opacity for a given color.
-
-
 
 |Type            |Requried|Postion|PipelineInput|
 |----------------|--------|-------|-------------|

@@ -9,12 +9,7 @@ Lists protocols
 
 Lists the protocols available to ffmpeg.
 
----
-### Examples
-#### EXAMPLE 1
-```PowerShell
-Get-FFMpeg -ListProtocol
-```
+It's an extension
 
 ---
 ### Parameters

@@ -9,6 +9,8 @@ Removes Audio
 
 Removes audio streams
 
+It's an extension
+
 ---
 ### Parameters
 #### **NoAudio**
