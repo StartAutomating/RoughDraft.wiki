@@ -13,6 +13,13 @@ Generates fractals using the mandelbrot filter.
 ### Related Links
 * [https://ffmpeg.org/ffmpeg-filters.html#mandelbrot](https://ffmpeg.org/ffmpeg-filters.html#mandelbrot)
 ---
+### Examples
+#### EXAMPLE 1
+```PowerShell
+New-Media -OutputPath "Mandelbrot.gif" -Duration "00:00:05" -Mandelbrot
+```
+
+---
 ### Parameters
 #### **Mandelbrot**
 

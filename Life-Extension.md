@@ -13,6 +13,13 @@ Uses the ffmpeg filter for life
 ### Related Links
 * [https://ffmpeg.org/ffmpeg-filters.html#life](https://ffmpeg.org/ffmpeg-filters.html#life)
 ---
+### Examples
+#### EXAMPLE 1
+```PowerShell
+New-Media -OutputPath "Life.gif" -Duration "00:00:05" -Life
+```
+
+---
 ### Parameters
 #### **Life**
 
